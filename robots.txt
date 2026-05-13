@@ -1,0 +1,22 @@
+# Robots.txt for Sahabat Otomotif
+# https://sahabatotomotif.vercel.app/
+
+User-agent: *
+Allow: /
+Disallow: /assets/vendor/
+
+# Sitemaps
+Sitemap: https://sahabatotomotif.vercel.app/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Google AI Overview / AEO
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /

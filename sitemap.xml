@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://sahabatotomotif.vercel.app/</loc>
+    <lastmod>2026-03-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sahabatotomotif.vercel.app/assets/img/products/product-1.webp</image:loc>
+      <image:title>Motor Unggulan Sahabat Otomotif</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sahabatotomotif.vercel.app/assets/img/about/about-square-8.webp</image:loc>
+      <image:title>Showroom Sahabat Otomotif</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sahabatotomotif.vercel.app/assets/img/products/product-2.webp</image:loc>
+      <image:title>Blaze 150 Matic</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sahabatotomotif.vercel.app/assets/img/products/product-3.webp</image:loc>
+      <image:title>Ranger 250 Trail</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sahabatotomotif.vercel.app/assets/img/products/product-4.webp</image:loc>
+      <image:title>Flash 125 Bebek</image:title>
+    </image:image>
+  </url>
+</urlset>

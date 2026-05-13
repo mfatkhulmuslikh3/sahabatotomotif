@@ -1,0 +1,21 @@
+{
+  "name": "Sahabat Otomotif",
+  "short_name": "SahabatOto",
+  "description": "Dealer motor terpercaya di Indonesia. Motor sport, matic, trail, dan bebek.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1a",
+  "theme_color": "#e31937",
+  "icons": [
+    {
+      "src": "assets/img/favicon.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
