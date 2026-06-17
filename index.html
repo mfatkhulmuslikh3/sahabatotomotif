@@ -97,15 +97,12 @@
         rel="stylesheet"
     /></noscript>
 
-    <!-- Critical CSS: Bootstrap + Icons (render-blocking, required) -->
-    <link
-      href="assets/vendor/bootstrap/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
-      rel="stylesheet"
-    />
+    <!-- Critical CSS: Bootstrap only (render-blocking) -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Defer Bootstrap Icons CSS (font preloaded below) -->
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" /></noscript>
 
     <!-- Non-critical vendor CSS: defer loading -->
     <link href="assets/vendor/aos/aos.css" rel="stylesheet" media="print" onload="this.media='all'" />
@@ -117,39 +114,36 @@
       <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
     </noscript>
 
-    <!-- Main CSS -->
-    <link href="assets/css/main.css" rel="stylesheet" />
+    <!-- Main CSS (deferred - critical styles inlined above) -->
+    <link href="assets/css/main.css" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="assets/css/main.css" rel="stylesheet" /></noscript>
 
-    <!-- Preload critical font + LCP hero image -->
+    <!-- Preload critical resources -->
+    <link rel="preload" as="style" href="assets/css/main.css" />
     <link rel="preload" as="font" href="assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2" type="font/woff2" crossorigin />
     <link rel="preload" as="image" href="assets/img/products/product-1.webp" type="image/webp" />
 
-    <!-- Inline critical preloader CSS to prevent FOUC -->
+    <!-- Inline critical CSS for above-fold rendering -->
     <style>
-      #preloader {
-        position: fixed;
-        inset: 0;
-        z-index: 99999;
-        background: #0a0f1a;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        transition:
-          opacity 0.5s,
-          visibility 0.5s;
-      }
-      #preloader .spinner {
-        width: 45px;
-        height: 45px;
-        border: 4px solid rgba(255, 255, 255, 0.1);
-        border-top-color: #e31937;
-        border-radius: 50%;
-        animation: spin 0.8s linear infinite;
-      }
-      @keyframes spin {
-        to {
-          transform: rotate(360deg);
-        }
+      /* Preloader */
+      #preloader{position:fixed;inset:0;z-index:99999;background:#0a0f1a;display:flex;align-items:center;justify-content:center;transition:opacity .5s,visibility .5s}
+      #preloader .spinner{width:45px;height:45px;border:4px solid rgba(255,255,255,.1);border-top-color:#e31937;border-radius:50%;animation:spin .8s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      /* Critical header */
+      .header{position:sticky;top:0;z-index:9997;background:rgba(10,15,26,.95);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.06);transition:all .3s}
+      .branding{min-height:70px}
+      .logo-img{width:42px;height:42px}
+      .sitename{font-size:1.25rem;font-family:'Montserrat',sans-serif;font-weight:800;color:#fff;text-transform:uppercase;letter-spacing:1.5px;margin:0}
+      .sitename span{color:#e31937}
+      /* Critical hero */
+      .hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;padding-top:120px;padding-bottom:60px;background:linear-gradient(135deg,#0a0f1a 0%,#0d1b2a 100%)}
+      .hero-content h1{font-size:2.8rem;font-weight:900;text-transform:uppercase;line-height:1.1;margin-bottom:16px;font-family:'Montserrat',sans-serif;color:#fff}
+      .text-accent{color:#e31937}
+      /* Mobile critical overrides */
+      @media(max-width:767px){
+        html,body{overflow-x:hidden;max-width:100vw}
+        .hero{min-height:auto;padding-top:156px;padding-bottom:50px}
+        .hero-content h1{font-size:1.75rem;text-align:center}
       }
     </style>
 
